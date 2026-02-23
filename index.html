@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <form id="form">
+            <h2>Register Here</h2>
+
+            <div class="form-control">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <small class="error"></small>
+            </div>
+
+            <div class="form-control">
+                <label>Email</label>
+                <input type="text" id="email" placeholder="Enter your email">
+                <small class="error"></small>
+            </div>
+
+            <div class="form-control">
+                <label>Phone</label>
+                <input type="text" id="phone" placeholder="Enter 10 digit number">
+                <small class="error"></small>
+            </div>
+
+            <div class="form-control">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Enter password">
+                <small class="error"></small>
+            </div>
+
+            <div class="form-control">
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword" placeholder="Confirm password">
+                <small class="error"></small>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
